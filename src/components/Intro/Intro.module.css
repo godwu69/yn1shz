@@ -1,0 +1,14 @@
+.container,
+.intro {
+    width: 100vw;
+    height: 100vh;
+    background: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.svg {
+    width: 80%;
+    height: auto;
+}
